@@ -1,8 +1,12 @@
 # 域名后缀匹配
 DOMAIN-SUFFIX,pancakeswap.finance
+DOMAIN-SUFFIX,pancake.xyz
+DOMAIN-SUFFIX,pancakeswap.com
+DOMAIN-SUFFIX,pancakeswap.info
 DOMAIN-SUFFIX,flap.sh
 DOMAIN-SUFFIX,flap.cool
-DOMAIN-SUFFIX,pancake.xyz
+
 
 # 域名匹配
 DOMAIN,api.binance.com
+DOMAIN,rpc.xlayer.tech
