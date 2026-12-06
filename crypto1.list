@@ -9,4 +9,7 @@ DOMAIN-SUFFIX,flap.cool
 
 # 域名匹配
 DOMAIN,api.binance.com
+DOMAIN,bsc-dataseed.bnbchain.org
 DOMAIN,rpc.xlayer.tech
+
+
