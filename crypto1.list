@@ -3,3 +3,6 @@ DOMAIN-SUFFIX,pancakeswap.finance
 DOMAIN-SUFFIX,flap.sh
 DOMAIN-SUFFIX,flap.cool
 DOMAIN-SUFFIX,pancake.xyz
+
+# 域名匹配
+DOMAIN,api.binance.com
