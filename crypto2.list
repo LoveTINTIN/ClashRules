@@ -6,7 +6,6 @@ DOMAIN-SUFFIX,alveyswap.app
 DOMAIN-SUFFIX,balinbank.com
 DOMAIN-SUFFIX,elvesdex.com
 DOMAIN-SUFFIX,elvesdiamonds.com
-DOMAIN-SUFFIX,pancakeswap.com
 DOMAIN-SUFFIX,avedex.cc
 DOMAIN-SUFFIX,aveipcheck.xyz
 DOMAIN-SUFFIX,aveapi.com
@@ -18,8 +17,7 @@ DOMAIN-SUFFIX,metatrader5.com
 DOMAIN-SUFFIX,geckoterminal.com
 
 #匹配域名
-DOMAIN,nodes.pancakeswap.info
-DOMAIN,wallet-api.pancakeswap.com
+#DOMAIN,nodes.pancakeswap.info
 
 # 域名关键字匹配
-DOMAIN-KEYWORD,pancakeswap
+#DOMAIN-KEYWORD,pancakeswap
