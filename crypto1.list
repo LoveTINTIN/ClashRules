@@ -10,8 +10,12 @@ DOMAIN-SUFFIX,bnbchain.org
 DOMAIN-SUFFIX,xlayer.tech
 
 # 域名匹配
-# DOMAIN,api.binance.com
-# DOMAIN,bsc-dataseed.bnbchain.org
+DOMAIN,api.binance.com
+DOMAIN,bsc-dataseed.bnbchain.org
 # DOMAIN,rpc.xlayer.tech
+
+# 域名关键字匹配
+#DOMAIN-KEYWORD,binance
+#DOMAIN-KEYWORD,bnbchain
 
 
