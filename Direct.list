@@ -10,6 +10,9 @@ DOMAIN-SUFFIX,nkvod.me
 DOMAIN-SUFFIX,steamcontent.com
 DOMAIN-SUFFIX,pphimalayanrt.com
 
+# 域名匹配
+DOMAIN,bsc-dataseed.bnbchain.org
+
 # 域名关键字匹配
 DOMAIN-KEYWORD,baidu
 
